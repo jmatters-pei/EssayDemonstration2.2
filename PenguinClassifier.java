@@ -1,6 +1,6 @@
 /** Student Name: Jonathan Matters 
  * Student ID: 3718743 
- * Date: 2024-06-30 
+ * Date: 2024-07-24 
  * Assignment #3 
  * Program Name: PenguinClassifier.java, 
  * Description: This program is a demonstration of using the Weka library to build and evaluate a decision tree classifier on the Palmer Penguins dataset.
@@ -15,7 +15,7 @@
  * However, the program is written in such a way that it can be easily modified to use a different dataset or to change the random seed for cross-validation if needed. The program also includes error handling to catch any exceptions that may occur during the loading of the dataset, building of the model, or evaluation, ensuring that it provides useful feedback in case of issues with the dataset. 
  * 
  * Particulars: 
- * J48 was the tree selected because it is a well-known decision tree algorithm. It is also easily explainable, which is better for a demonstration where the purpose is to show the Weka library not the teach data science. 
+ * J48 was the tree selected because it is a well-known decision tree algorithm. It is also easily explainable, which is better for a demonstration where the purpose is to show the Weka library not to teach data science. 
  * 
  * Compilation and Execution Instructions: 
  * To compile and execute this program, follow these steps: 
